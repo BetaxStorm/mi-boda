@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nuestra Boda · A | E</title>
+ 
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garant:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet" />
+ 
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+ 
+  <!-- Canvas de partículas flotantes -->
+  <canvas id="particles-canvas"></canvas>
+ 
+  <!-- ═══════════════════════════════════════
+       HERO
+  ═══════════════════════════════════════ -->
+  <section id="hero">
+    <div class="hero-overlay"></div>
+ 
+    <!-- Decoración de esquinas hero -->
+    <div class="corner-deco corner-tl" aria-hidden="true"></div>
+    <div class="corner-deco corner-tr" aria-hidden="true"></div>
+    <div class="corner-deco corner-bl" aria-hidden="true"></div>
+    <div class="corner-deco corner-br" aria-hidden="true"></div>
+ 
+    <!-- Líneas laterales decorativas -->
+    <div class="side-line side-left" aria-hidden="true"></div>
+    <div class="side-line side-right" aria-hidden="true"></div>
+ 
+    <div class="hero-content">
+      <p class="eyebrow">Nuestra Boda</p>
+ 
+      <!-- Monograma florido en lugar de anillos SVG básicos -->
+      <div class="monogram-deco" aria-hidden="true">
+        <svg viewBox="0 0 200 80" xmlns="http://www.w3.org/2000/svg">
+          <!-- Línea central ornamental -->
+          <line x1="0" y1="40" x2="60" y2="40" stroke="#C9A96E" stroke-width="0.6" opacity="0.7"/>
+          <circle cx="70" cy="40" r="3" fill="none" stroke="#C9A96E" stroke-width="0.8"/>
+          <circle cx="70" cy="40" r="6" fill="none" stroke="#C9A96E" stroke-width="0.4" opacity="0.5"/>
+          <!-- Diamante central -->
+          <polygon points="100,28 112,40 100,52 88,40" fill="none" stroke="#C9A96E" stroke-width="0.8"/>
+          <polygon points="100,34 106,40 100,46 94,40" fill="none" stroke="#C9A96E" stroke-width="0.4" opacity="0.6"/>
+          <!-- Espejo derecho -->
+          <circle cx="130" cy="40" r="3" fill="none" stroke="#C9A96E" stroke-width="0.8"/>
+          <circle cx="130" cy="40" r="6" fill="none" stroke="#C9A96E" stroke-width="0.4" opacity="0.5"/>
+          <line x1="140" y1="40" x2="200" y2="40" stroke="#C9A96E" stroke-width="0.6" opacity="0.7"/>
+          <!-- Puntos cardinales del diamante -->
+          <circle cx="100" cy="28" r="1.5" fill="#C9A96E" opacity="0.8"/>
+          <circle cx="112" cy="40" r="1.5" fill="#C9A96E" opacity="0.8"/>
+          <circle cx="100" cy="52" r="1.5" fill="#C9A96E" opacity="0.8"/>
+          <circle cx="88"  cy="40" r="1.5" fill="#C9A96E" opacity="0.8"/>
+        </svg>
+      </div>
+ 
+      <h1 class="initials">A <span class="separator">&</span> E</h1>
+      <p class="names">Abdiel &amp; Elizabeth</p>
+      <p class="wedding-date">01 · 08 · 2026</p>
+ 
+      <!-- Ornamento inferior -->
+      <div class="hero-ornament" aria-hidden="true">
+        <svg viewBox="0 0 160 16" xmlns="http://www.w3.org/2000/svg">
+          <line x1="0" y1="8" x2="58" y2="8" stroke="#C9A96E" stroke-width="0.5" opacity="0.6"/>
+          <circle cx="65" cy="8" r="2" fill="#C9A96E" opacity="0.8"/>
+          <circle cx="80" cy="8" r="4" fill="none" stroke="#C9A96E" stroke-width="0.8"/>
+          <circle cx="80" cy="8" r="1.5" fill="#C9A96E" opacity="0.9"/>
+          <circle cx="95" cy="8" r="2" fill="#C9A96E" opacity="0.8"/>
+          <line x1="102" y1="8" x2="160" y2="8" stroke="#C9A96E" stroke-width="0.5" opacity="0.6"/>
+        </svg>
+      </div>
+    </div>
+ 
+    <div class="scroll-hint" aria-hidden="true">
+      <span></span>
+    </div>
+  </section>
+ 
+  <!-- ═══════════════════════════════════════
+       QUOTE
+  ═══════════════════════════════════════ -->
+  <section id="quote" class="section-padded">
+    <div class="section-border-deco" aria-hidden="true"></div>
+    <div class="container narrow">
+      <div class="quote-mark">&ldquo;</div>
+      <blockquote class="reveal">
+        Aunque todo cambie, nuestro amor permanecerá para siempre.
+        Hoy sellamos nuestra promesa de que ni el tiempo,
+        ni las muchas aguas podrán borrarla.
+      </blockquote>
+      <cite class="reveal" style="--delay:150ms">Isaías 54:10</cite>
+      <div class="divider-ornament reveal" style="--delay:300ms" aria-hidden="true">
+        <svg viewBox="0 0 200 24" xmlns="http://www.w3.org/2000/svg">
+          <line x1="0" y1="12" x2="72" y2="12" stroke="currentColor" stroke-width="0.5"/>
+          <path d="M80 12 L86 6 L92 12 L86 18 Z" fill="none" stroke="currentColor" stroke-width="0.8"/>
+          <circle cx="100" cy="12" r="3" fill="currentColor" opacity="0.7"/>
+          <path d="M108 12 L114 6 L120 12 L114 18 Z" fill="none" stroke="currentColor" stroke-width="0.8"/>
+          <line x1="128" y1="12" x2="200" y2="12" stroke="currentColor" stroke-width="0.5"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ═══════════════════════════════════════
+       FAMILIA
+  ═══════════════════════════════════════ -->
+  <section id="familia" class="section-padded section-wine">
+    <div class="corner-deco corner-tl" aria-hidden="true"></div>
+    <div class="corner-deco corner-tr" aria-hidden="true"></div>
+    <div class="corner-deco corner-bl" aria-hidden="true"></div>
+    <div class="corner-deco corner-br" aria-hidden="true"></div>
+    <div class="container">
+      <p class="section-label reveal">Con la bendición de Dios y nuestros padres</p>
+      <div class="parents-grid">
+        <div class="parent-col reveal">
+          <p>Juan Carlos Godoy C.</p>
+          <p>María Cristina Villarroel P.</p>
+        </div>
+        <div class="parent-divider reveal" style="--delay:100ms" aria-hidden="true">
+          <svg viewBox="0 0 20 120" xmlns="http://www.w3.org/2000/svg">
+            <line x1="10" y1="0" x2="10" y2="42" stroke="currentColor" stroke-width="0.5" opacity="0.5"/>
+            <polygon points="10,48 14,54 10,60 6,54" fill="none" stroke="currentColor" stroke-width="0.8" opacity="0.8"/>
+            <line x1="10" y1="66" x2="10" y2="120" stroke="currentColor" stroke-width="0.5" opacity="0.5"/>
+          </svg>
+        </div>
+        <div class="parent-col reveal" style="--delay:200ms">
+          <p>Alfredo Sarabia H.</p>
+          <p>Jenny Ortuño P.</p>
+        </div>
+      </div>
+      <p class="union-phrase reveal">Iniciamos una sola vida juntos</p>
+      <h2 class="couple-name reveal" style="--delay:100ms">Abdiel &amp; Elizabeth</h2>
+      <p class="sub-phrase reveal" style="--delay:200ms">Y queremos compartir esta alegría tan grande con ustedes</p>
+    </div>
+  </section>
+ 
+  <!-- ═══════════════════════════════════════
+       CUENTA REGRESIVA
+  ═══════════════════════════════════════ -->
+  <section id="countdown" class="section-padded">
+    <div class="section-border-deco" aria-hidden="true"></div>
+    <div class="container narrow">
+      <p class="section-label">Faltan</p>
+      <div class="countdown-grid">
+        <div class="countdown-block reveal" style="--delay:0ms">
+          <span id="cd-days">--</span>
+          <label>Días</label>
+        </div>
+        <div class="countdown-block reveal" style="--delay:100ms">
+          <span id="cd-hours">--</span>
+          <label>Horas</label>
+        </div>
+        <div class="countdown-block reveal" style="--delay:200ms">
+          <span id="cd-minutes">--</span>
+          <label>Minutos</label>
+        </div>
+        <div class="countdown-block reveal" style="--delay:300ms">
+          <span id="cd-seconds">--</span>
+          <label>Segundos</label>
+        </div>
+      </div>
+      <p class="section-label" style="margin-top:2rem;">Para el gran día</p>
+    </div>
+  </section>
+ 
+  <!-- ═══════════════════════════════════════
+       CEREMONIA
+  ═══════════════════════════════════════ -->
+  <section id="ceremonia" class="section-padded section-alt">
+    <div class="container">
+      <div class="event-card reveal">
+        <div class="card-corner card-corner-tl"></div>
+        <div class="card-corner card-corner-tr"></div>
+        <div class="card-corner card-corner-bl"></div>
+        <div class="card-corner card-corner-br"></div>
+        <p class="event-type">Ceremonia</p>
+        <h3>Iglesia Sanidad Divina Humboldt</h3>
+        <p class="event-detail">Av. Humboldt Nro. 1190</p>
+        <p class="event-detail">Cochabamba, Bolivia</p>
+        <div class="event-time">
+          <span class="time-label">Hora</span>
+          <span class="time-value">12:30 p.m.</span>
+        </div>
+        <p class="event-date-tag">01 | 08 | 2026</p>
+        <a class="map-btn"
+           href="https://maps.app.goo.gl/qyrHr5oDvQjhbppK7"
+           target="_blank"
+           rel="noopener noreferrer">
+          Ver en Google Maps
+        </a>
+      </div>
+ 
+      <div class="section-divider" aria-hidden="true">
+        <svg viewBox="0 0 240 24" xmlns="http://www.w3.org/2000/svg">
+          <line x1="0" y1="12" x2="88" y2="12" stroke="currentColor" stroke-width="0.5"/>
+          <path d="M96 12 L102 6 L108 12 L102 18 Z" fill="none" stroke="currentColor" stroke-width="0.8"/>
+          <circle cx="120" cy="12" r="3" fill="currentColor" opacity="0.6"/>
+          <path d="M132 12 L138 6 L144 12 L138 18 Z" fill="none" stroke="currentColor" stroke-width="0.8"/>
+          <line x1="152" y1="12" x2="240" y2="12" stroke="currentColor" stroke-width="0.5"/>
+        </svg>
+      </div>
+ 
+      <div class="reception-note reveal">
+        <p class="section-label">Invitación</p>
+        <blockquote class="reception-quote">
+          Después de dar el Sí ante Dios,<br/>
+          será un grato honor compartir<br/>
+          la celebración de nuestra nueva historia.
+        </blockquote>
+      </div>
+ 
+      <div class="event-card reveal" style="--delay:100ms">
+        <div class="card-corner card-corner-tl"></div>
+        <div class="card-corner card-corner-tr"></div>
+        <div class="card-corner card-corner-bl"></div>
+        <div class="card-corner card-corner-br"></div>
+        <p class="event-type">Recepción</p>
+        <h3>Casa Ortuño</h3>
+        <p class="event-detail">Cochabamba, Bolivia</p>
+        <p class="event-date-tag">01 | 08 | 2026</p>
+        <a class="map-btn"
+           href="https://maps.app.goo.gl/jvzLat19zgQZHh728"
+           target="_blank"
+           rel="noopener noreferrer">
+          Ver en Google Maps
+        </a>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ═══════════════════════════════════════
+       GALERÍA
+  ═══════════════════════════════════════ -->
+  <section id="galeria" class="section-padded">
+    <div class="container">
+      <p class="section-label">Nuestra Historia</p>
+      <div class="gallery-grid">
+        <div class="gallery-item reveal" style="--delay:0ms">
+          <img src="img/CFER7509.jpg" alt="Foto de la pareja en la boda" />
+        </div>
+        <div class="gallery-item reveal tall" style="--delay:100ms">
+          <img src="img/CFER7544.jpg" alt="Foto de la pareja en la boda" />
+        </div>
+        <div class="gallery-item reveal" style="--delay:200ms">
+          <img src="img/CFER7603.jpg" alt="Foto de la pareja en la boda" />
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ═══════════════════════════════════════
+       MÚSICA — YouTube embebido desde 0:29
+  ═══════════════════════════════════════ -->
+  <section id="musica" class="section-padded section-wine">
+    <div class="corner-deco corner-tl" aria-hidden="true"></div>
+    <div class="corner-deco corner-tr" aria-hidden="true"></div>
+    <div class="corner-deco corner-bl" aria-hidden="true"></div>
+    <div class="corner-deco corner-br" aria-hidden="true"></div>
+    <div class="container narrow center">
+      <p class="section-label">Música de fondo</p>
+      <p class="music-intro">Deja que esta melodía acompañe tu lectura</p>
+ 
+      <div class="music-player reveal">
+        <button id="music-btn" class="music-toggle" aria-label="Reproducir música">
+          <svg id="icon-play" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+          <svg id="icon-pause" viewBox="0 0 24 24" fill="currentColor" style="display:none">
+            <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>
+          </svg>
+        </button>
+        <div class="music-info">
+          <span class="music-title">Mi último día</span>
+          <span class="music-artist">Tercer Cielo</span>
+        </div>
+        <div class="music-bars" id="music-bars" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+ 
+      <!-- Contenedor YouTube IFrame API -->
+      <div id="yt-container" style="position:absolute;width:0;height:0;overflow:hidden;pointer-events:none;">
+        <div id="yt-player"></div>
+      </div>
+ 
+    </div>
+  </section>
+ 
+  <!-- ═══════════════════════════════════════
+       CONFIRMACIÓN DE ASISTENCIA
+  ═══════════════════════════════════════ -->
+  <section id="rsvp" class="section-padded section-alt">
+    <div class="container narrow">
+      <p class="section-label">Confirmación de asistencia</p>
+ 
+      <div class="rsvp-card reveal">
+        <div class="card-corner card-corner-tl"></div>
+        <div class="card-corner card-corner-tr"></div>
+        <div class="card-corner card-corner-bl"></div>
+        <div class="card-corner card-corner-br"></div>
+ 
+        <!-- Ornamento superior en lugar de anillos -->
+        <div class="rsvp-header-ornament" aria-hidden="true">
+          <svg viewBox="0 0 160 32" xmlns="http://www.w3.org/2000/svg">
+            <line x1="0" y1="16" x2="52" y2="16" stroke="currentColor" stroke-width="0.5" opacity="0.6"/>
+            <path d="M58 16 L64 10 L70 16 L64 22 Z" fill="none" stroke="currentColor" stroke-width="0.9"/>
+            <circle cx="80" cy="16" r="5" fill="none" stroke="currentColor" stroke-width="0.9"/>
+            <circle cx="80" cy="16" r="2" fill="currentColor" opacity="0.7"/>
+            <path d="M90 16 L96 10 L102 16 L96 22 Z" fill="none" stroke="currentColor" stroke-width="0.9"/>
+            <line x1="108" y1="16" x2="160" y2="16" stroke="currentColor" stroke-width="0.5" opacity="0.6"/>
+          </svg>
+        </div>
+ 
+        <div class="rsvp-header">
+          <p class="rsvp-subtitle">
+            Nos encantaría contarte entre nuestros invitados.<br/>
+            Por favor confirma tu asistencia antes del
+          </p>
+          <p class="rsvp-deadline">15 de Julio de 2026</p>
+        </div>
+ 
+        <div class="rsvp-form">
+          <div class="rsvp-field">
+            <label for="rsvp-name">Tu nombre completo</label>
+            <input type="text" id="rsvp-name" placeholder="Ej. María González" />
+          </div>
+ 
+          <div class="rsvp-field">
+            <label>¿Cuántas personas asistirán?</label>
+            <div class="rsvp-counter">
+              <button class="counter-btn" id="btn-minus" aria-label="Restar">−</button>
+              <span id="guest-count">1</span>
+              <button class="counter-btn" id="btn-plus" aria-label="Sumar">+</button>
+            </div>
+          </div>
+ 
+          <div class="rsvp-actions">
+            <a id="btn-confirm" class="rsvp-btn rsvp-btn-confirm" href="#" target="_blank" rel="noopener noreferrer">
+              ✓ &nbsp;Confirmar asistencia
+            </a>
+            <a id="btn-decline" class="rsvp-btn rsvp-btn-decline" href="#" target="_blank" rel="noopener noreferrer">
+              ✗ &nbsp;No podré asistir
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ═══════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════ -->
+  <footer id="footer">
+    <div class="corner-deco corner-tl" aria-hidden="true"></div>
+    <div class="corner-deco corner-tr" aria-hidden="true"></div>
+    <div class="corner-deco corner-bl" aria-hidden="true"></div>
+    <div class="corner-deco corner-br" aria-hidden="true"></div>
+    <div class="container narrow center">
+      <!-- Ornamento footer -->
+      <div class="footer-ornament" aria-hidden="true">
+        <svg viewBox="0 0 180 40" xmlns="http://www.w3.org/2000/svg">
+          <line x1="0" y1="20" x2="60" y2="20" stroke="#C9A96E" stroke-width="0.5" opacity="0.5"/>
+          <path d="M66 20 L72 14 L78 20 L72 26 Z" fill="none" stroke="#C9A96E" stroke-width="0.8"/>
+          <path d="M82 12 L90 20 L82 28 L74 20" fill="none" stroke="#C9A96E" stroke-width="0.4" opacity="0.4"/>
+          <circle cx="90" cy="20" r="4" fill="none" stroke="#C9A96E" stroke-width="0.9"/>
+          <circle cx="90" cy="20" r="1.5" fill="#C9A96E" opacity="0.8"/>
+          <path d="M98 12 L90 20 L98 28 L106 20" fill="none" stroke="#C9A96E" stroke-width="0.4" opacity="0.4"/>
+          <path d="M102 20 L108 14 L114 20 L108 26 Z" fill="none" stroke="#C9A96E" stroke-width="0.8"/>
+          <line x1="120" y1="20" x2="180" y2="20" stroke="#C9A96E" stroke-width="0.5" opacity="0.5"/>
+        </svg>
+      </div>
+      <p class="footer-names">Abdiel &amp; Elizabeth</p>
+      <p class="footer-date">01 · 08 · 2026</p>
+      <p class="footer-city">Cochabamba, Bolivia</p>
+      <p class="footer-verse">&ldquo;Lo que Dios unió, que no lo separe el hombre.&rdquo;</p>
+    </div>
+  </footer>
+ 
+  <script src="script.js"></script>
+</body>
+</html>
